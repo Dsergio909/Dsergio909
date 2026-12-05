@@ -35,7 +35,7 @@ Busco un rol **remoto o híbrido (Bogotá)** en análisis de datos, automatizaci
 <a href="https://github.com/Dsergio909/ojo-del-mundo"><img src="assets/card-ojo-del-mundo.svg" alt="Ojo del mundo: dibuja un mundo de Minecraft en 3D desde sus archivos para que Claude lo revise; servidor MCP con 32 herramientas. Ver código" width="49%"/></a>
 <img src="assets/card-crunch-heist.svg" alt="Crunch Heist: juego de Roblox con universo propio, en pruebas" width="49%"/>
 
-<sub>Código: [comercio-exterior-colombia](https://github.com/Dsergio909/comercio-exterior-colombia) · [olist-logistica-sql](https://github.com/Dsergio909/olist-logistica-sql) · [vuelos-colombia](https://github.com/Dsergio909/vuelos-colombia) · [taller3d-costos](https://github.com/Dsergio909/taller3d-costos) · [supplier-radar](https://github.com/Dsergio909/supplier-radar) · [supplier-scout](https://github.com/Dsergio909/supplier-scout) · [mesa-de-cotejo](https://github.com/Dsergio909/mesa-de-cotejo) · [ojo-del-mundo](https://github.com/Dsergio909/ojo-del-mundo) · el de los agentes es privado.</sub>
+<sub>Código: [comercio-exterior-colombia](https://github.com/Dsergio909/comercio-exterior-colombia) · [olist-logistica-sql](https://github.com/Dsergio909/olist-logistica-sql) · [vuelos-colombia](https://github.com/Dsergio909/vuelos-colombia) · [taller3d-costos](https://github.com/Dsergio909/taller3d-costos) · [supplier-radar](https://github.com/Dsergio909/supplier-radar) · [supplier-scout](https://github.com/Dsergio909/supplier-scout) · [mesa-de-cotejo](https://github.com/Dsergio909/mesa-de-cotejo) · [ojo-del-mundo](https://github.com/Dsergio909/ojo-del-mundo) · [solicitudes-envio-demo](https://github.com/Dsergio909/solicitudes-envio-demo) (proyecto para un usuario real, con datos inventados) · el de los agentes es privado.</sub>
 
 <img src="assets/matrix-divider.svg" width="100%" alt=""/>
 
@@ -47,6 +47,7 @@ Cifras reales de mi registro de trabajo. Cada entrega lleva su verificación.
 [ OK ] comercio-exterior  13 de 13 cifras del boletín del DANE · 96 pruebas
 [ OK ] vuelos-colombia    56 de 56 cifras del tablero iguales al SQL · 41 pruebas
 [ OK ] olist-logistica    35 cifras rehechas por otro camino, todas iguales · 58 pruebas
+[ OK ] envios-demo        Excel real: meter una columna no rompe nada · 0 errores en 11 hojas
 [ OK ] taller3d-costos    la misma fórmula en Python, SQL, Power BI y n8n · 66 pruebas
 [ OK ] supplier-scout     58 de 58 proveedores comprobados por NIT · 199 pruebas
 [ OK ] supplier-radar     159/201 fotos difíciles bien leídas · 0 aplicadas mal
@@ -90,6 +91,7 @@ Looking for a **remote or hybrid (Bogotá)** role in data analysis, process auto
 | **Colombia's foreign trade** | DANE export microdata (3.7 million records) in SQL and Power BI. All 13 bulletin figures reconcile; found errors the bulletin doesn't show. Two n8n flows with a local AI summary I approve. 96 tests. | [Code](https://github.com/Dsergio909/comercio-exterior-colombia) |
 | **Olist logistics** | 99,441 orders from a Brazilian online store: where deliveries get delayed and how much the review score drops per day late. SQL, Power BI, 58 tests. | [Code](https://github.com/Dsergio909/olist-logistica-sql) |
 | **Flights in Colombia** | Routes, seasons and airlines with Aerocivil data. After Viva and Ultra left, Avianca and LATAM rose to 77.9% of domestic passengers. SQL, Power BI, 41 tests. | [Code](https://github.com/Dsergio909/vuelos-colombia) |
+| **Shipping requests (sample)** | Independent project for a real user, shown with made-up data: form, Excel with formulas and an Office Script, a bulk upload sheet and 9 indicators for Power BI. It finds each column by its title, so a new form column breaks nothing. | [Code](https://github.com/Dsergio909/solicitudes-envio-demo) |
 | **3D workshop costing** | What each piece really costs and what to charge, with an n8n quote I approve. Made-up data, real method; the same formula in Python, SQL, Power BI and n8n. 66 tests. | [Code](https://github.com/Dsergio909/taller3d-costos) |
 | **Supplier Radar** | Public rebuild, with synthetic data, of the supplier and contract system I built during my procurement internship: automatic document requests, confidence-tiered reply detection (unclear cases go to human review), documents read by content, even phone photos, and checked for age, and dashboards computed from dates only. Apps Script, zero paid tools. | [Demo](https://dsergio909.github.io/supplier-radar/) · [Code](https://github.com/Dsergio909/supplier-radar) |
 | **Supplier Scout** | Finds suppliers the way purchasing does: national companies and individuals that already sell to the state (SECOP II), your own suppliers, nearby businesses and ready-made web searches, then a shortlist and quote requests. 58 of 58 national suppliers verified by tax ID. | [Demo](https://dsergio909.github.io/supplier-scout/) · [Code](https://github.com/Dsergio909/supplier-scout) |
@@ -103,6 +105,7 @@ Looking for a **remote or hybrid (Bogotá)** role in data analysis, process auto
 [ OK ] foreign-trade      13 of 13 DANE bulletin figures match · 96 tests
 [ OK ] flights-colombia   56 of 56 dashboard figures match the SQL · 41 tests
 [ OK ] olist-logistics    35 figures redone another way, all equal · 58 tests
+[ OK ] shipping-demo      real Excel: inserting a column breaks nothing · 0 errors in 11 sheets
 [ OK ] 3d-workshop-costs  same formula in Python, SQL, Power BI and n8n · 66 tests
 [ OK ] supplier-scout     58 of 58 suppliers verified by tax ID · 199 tests
 [ OK ] supplier-radar     159/201 hard photos read right · 0 wrongly applied
