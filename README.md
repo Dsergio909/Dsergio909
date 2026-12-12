@@ -28,11 +28,11 @@ Busco un rol **remoto o híbrido (Bogotá)** en análisis de datos, automatizaci
 <a href="https://github.com/Dsergio909/olist-logistica-sql"><img src="assets/card-olist-logistica-sql.svg" alt="Olist logística: 99.441 pedidos de una tienda de Brasil; dónde se demoran las entregas y cuánto baja la nota con cada día de retraso. Ver código" width="49%"/></a>
 <a href="https://github.com/Dsergio909/vuelos-colombia"><img src="assets/card-vuelos-colombia.svg" alt="Vuelos en Colombia: rutas, temporadas y aerolíneas con datos de la Aerocivil; sin Viva y Ultra, Avianca y LATAM subieron al 77,9 %. Ver código" width="49%"/></a>
 <a href="https://github.com/Dsergio909/taller3d-costos"><img src="assets/card-taller3d-costos.svg" alt="Taller 3D: costos. Cuánto cuesta de verdad cada pieza y a qué precio venderla; cotiza en n8n y yo apruebo; datos inventados. Ver código" width="49%"/></a>
-<a href="https://dsergio909.github.io/supplier-radar/"><img src="assets/card-supplier-radar.svg" alt="Supplier Radar: sistema de proveedores de la práctica reconstruido con datos ficticios; lee hasta fotos del celular y revisa que cada documento esté vigente. Ver demo" width="49%"/></a>
+<a href="https://dsergio909.github.io/supplier-radar/"><img src="assets/card-supplier-radar.svg" alt="Supplier Radar: sistema de proveedores y contratos reconstruido con datos ficticios; lee hasta fotos del celular y revisa que cada documento esté vigente. Ver demo" width="49%"/></a>
 <a href="https://dsergio909.github.io/supplier-scout/"><img src="assets/card-supplier-scout.svg" alt="Supplier Scout: busca proveedores como lo hace compras: nacionales de SECOP II, los tuyos y los cercanos; 58 de 58 comprobados por NIT. Ver demo" width="49%"/></a>
 <a href="https://dsergio909.github.io/mesa-de-cotejo/"><img src="assets/card-mesa-de-cotejo.svg" alt="Mesa de Cotejo: reclamos por suplantación de identidad sin que se venza ningún plazo de la Ley 2573; 109 pruebas y las fechas nunca con IA. Ver demo" width="49%"/></a>
 <a href="https://dsergio909.github.io/#caso-foxy"><img src="assets/card-agentes-ia.svg" alt="Agentes de IA: diseño 3D y marketing con Claude Code conectados por MCP a Blender, Bambu Studio y DaVinci Resolve. Ver caso" width="49%"/></a>
-<a href="https://github.com/Dsergio909/ojo-del-mundo"><img src="assets/card-ojo-del-mundo.svg" alt="Ojo del mundo: dibuja un mundo de Minecraft en 3D desde sus archivos para que Claude lo revise; servidor MCP con 32 herramientas. Ver código" width="49%"/></a>
+<a href="https://github.com/Dsergio909/ojo-del-mundo"><img src="assets/card-ojo-del-mundo.svg" alt="Ojo del mundo: dibuja un mundo de Minecraft en 3D desde sus archivos para que Claude lo revise; servidor MCP con 14 herramientas. Ver código" width="49%"/></a>
 <img src="assets/card-crunch-heist.svg" alt="Crunch Heist: juego de Roblox con universo propio, en pruebas" width="49%"/>
 
 <sub>Código: [comercio-exterior-colombia](https://github.com/Dsergio909/comercio-exterior-colombia) · [olist-logistica-sql](https://github.com/Dsergio909/olist-logistica-sql) · [vuelos-colombia](https://github.com/Dsergio909/vuelos-colombia) · [taller3d-costos](https://github.com/Dsergio909/taller3d-costos) · [supplier-radar](https://github.com/Dsergio909/supplier-radar) · [supplier-scout](https://github.com/Dsergio909/supplier-scout) · [mesa-de-cotejo](https://github.com/Dsergio909/mesa-de-cotejo) · [ojo-del-mundo](https://github.com/Dsergio909/ojo-del-mundo) · [solicitudes-envio-demo](https://github.com/Dsergio909/solicitudes-envio-demo) (proyecto para un usuario real, con datos inventados) · el de los agentes es privado.</sub>
@@ -52,7 +52,7 @@ Cifras reales de mi registro de trabajo. Cada entrega lleva su verificación.
 [ OK ] supplier-scout     58 de 58 proveedores comprobados por NIT · 199 pruebas
 [ OK ] supplier-radar     159/201 fotos difíciles bien leídas · 0 aplicadas mal
 [ OK ] mesa-de-cotejo     109 pruebas · 24 de 24 fallas de auditoría corregidas
-[ OK ] ojo-del-mundo      32 herramientas MCP · pruebas en Windows y Linux
+[ OK ] ojo-del-mundo      14 herramientas MCP · pruebas en Windows, macOS y Linux
 [ OK ] panel de mercadeo  46 pruebas · leyó 285 videos de 14 cuentas con IA local
 [ OK ] video con IA       generado en mi propio PC, sin nube, con 8 GB de VRAM
 ```
@@ -93,11 +93,11 @@ Looking for a **remote or hybrid (Bogotá)** role in data analysis, process auto
 | **Flights in Colombia** | Routes, seasons and airlines with Aerocivil data. After Viva and Ultra left, Avianca and LATAM rose to 77.9% of domestic passengers. SQL, Power BI, 41 tests. | [Code](https://github.com/Dsergio909/vuelos-colombia) |
 | **Shipping requests (sample)** | Independent project for a real user, shown with made-up data: form, Excel with formulas and an Office Script, a bulk upload sheet and 9 indicators for Power BI. It finds each column by its title, so a new form column breaks nothing. | [Code](https://github.com/Dsergio909/solicitudes-envio-demo) |
 | **3D workshop costing** | What each piece really costs and what to charge, with an n8n quote I approve. Made-up data, real method; the same formula in Python, SQL, Power BI and n8n. 66 tests. | [Code](https://github.com/Dsergio909/taller3d-costos) |
-| **Supplier Radar** | Public rebuild, with synthetic data, of the supplier and contract system I built during my procurement internship: automatic document requests, confidence-tiered reply detection (unclear cases go to human review), documents read by content, even phone photos, and checked for age, and dashboards computed from dates only. Apps Script, zero paid tools. | [Demo](https://dsergio909.github.io/supplier-radar/) · [Code](https://github.com/Dsergio909/supplier-radar) |
+| **Supplier Radar** | Public rebuild, with synthetic data, of the supplier and contract system I built while working in procurement: automatic document requests, confidence-tiered reply detection (unclear cases go to human review), documents read by content, even phone photos, and checked for age, and dashboards computed from dates only. Apps Script, zero paid tools. | [Demo](https://dsergio909.github.io/supplier-radar/) · [Code](https://github.com/Dsergio909/supplier-radar) |
 | **Supplier Scout** | Finds suppliers the way purchasing does: national companies and individuals that already sell to the state (SECOP II), your own suppliers, nearby businesses and ready-made web searches, then a shortlist and quote requests. 58 of 58 national suppliers verified by tax ID. | [Demo](https://dsergio909.github.io/supplier-scout/) · [Code](https://github.com/Dsergio909/supplier-scout) |
 | **Mesa de Cotejo** | Operations desk for a lender to handle identity-theft claims without missing any deadline of Colombia's Law 2573 of 2026: legal clock in business days, evidence score, fraud networks and two-signature approvals. Legal dates come from code, never from AI. 109 tests. | [Demo](https://dsergio909.github.io/mesa-de-cotejo/) · [Code](https://github.com/Dsergio909/mesa-de-cotejo) |
 | **AI agents** | 3D design and marketing agents built with Claude Code, connected to Blender, Bambu Studio and DaVinci Resolve, plus a local inventory and content dashboard (Python, FastAPI, SQLite). | [Case study](https://dsergio909.github.io/?lang=en#caso-foxy) (private code) |
-| **Ojo del mundo** | Draws a Minecraft world in 3D straight from its save files so Claude can review it without screenshots. MCP server with 32 tools; tests run on Windows and Linux. | [Code](https://github.com/Dsergio909/ojo-del-mundo) |
+| **Ojo del mundo** | Draws a Minecraft world in 3D straight from its save files so Claude can review it without screenshots. Read-only MCP server with 14 tools; tests run on Windows, macOS and Linux. | [Code](https://github.com/Dsergio909/ojo-del-mundo) |
 | **Crunch Heist** | Roblox game with an original world: base raids, tycoon and collection, no pay-to-win. Built with Claude Code. | In testing |
 
 ### `> tail achievements.log`
@@ -110,7 +110,7 @@ Looking for a **remote or hybrid (Bogotá)** role in data analysis, process auto
 [ OK ] supplier-scout     58 of 58 suppliers verified by tax ID · 199 tests
 [ OK ] supplier-radar     159/201 hard photos read right · 0 wrongly applied
 [ OK ] mesa-de-cotejo     109 tests · 24 of 24 audit findings fixed
-[ OK ] ojo-del-mundo      32 MCP tools · tests on Windows and Linux
+[ OK ] ojo-del-mundo      14 MCP tools · tests on Windows, macOS and Linux
 [ OK ] marketing panel    46 tests · read 285 videos from 14 accounts with local AI
 [ OK ] AI video           generated on my own PC, no cloud, with 8 GB of VRAM
 ```
