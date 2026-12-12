@@ -14,7 +14,7 @@
 
 ## `> whoami`
 
-Profesional en **Negocios Internacionales** (Universidad Santo Tomás, grado en trámite) en Bogotá, Colombia. Resuelvo problemas operativos con la herramienta que el problema pida: **automatización, IA generativa, código y datos**. No vengo de ingeniería: aprendo construyendo.
+Profesional en **Negocios Internacionales** (Universidad Santo Tomás, grado en trámite) en Bogotá, Colombia. Resuelvo problemas operativos con la herramienta que el problema pida: **automatización, IA generativa, código y datos**. Aprendo construyendo.
 
 Trabajo como director de un equipo de IAs: unas diseñan, otras hacen el volumen y Claude audita todo antes de que llegue a producción. Lo dudoso siempre pasa por una persona, y nada sale sin pruebas.
 
@@ -78,7 +78,7 @@ explorando       Antigravity · Google Flow · Higgsfield · Adobe
 
 ### `> whoami`
 
-**International Business** graduate (Universidad Santo Tomás, diploma pending) based in Bogotá, Colombia. I solve operational problems with whatever tool the problem calls for: **automation, generative AI, code and data**. I don't come from an engineering background: I learn by building.
+**International Business** graduate (Universidad Santo Tomás, diploma pending) based in Bogotá, Colombia. I solve operational problems with whatever tool the problem calls for: **automation, generative AI, code and data**. I learn by building.
 
 I work as the director of a team of AIs: some design, others handle the volume, and Claude audits everything before it ships. Anything unclear always goes to a person, and nothing ships without tests.
 
