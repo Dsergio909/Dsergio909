@@ -50,7 +50,7 @@ Cifras reales de mi registro de trabajo. Cada entrega lleva su verificación.
 [ OK ] comercio-exterior  13 de 13 cifras del boletín del DANE · 101 pruebas
 [ OK ] vuelos-colombia    56 de 56 cifras del tablero iguales al SQL · 46 pruebas
 [ OK ] olist-logistica    46 cifras rehechas por otro camino, todas iguales · 60 pruebas
-[ OK ] ga4-bigquery       3.656 cifras del tablero iguales al SQL · 150 pruebas
+[ OK ] ga4-bigquery       3.656 cifras del tablero iguales al SQL · 170 pruebas
 [ OK ] embudo-crm         60 de 60 solicitudes de prueba donde debían · 80 pruebas
 [ OK ] conciliacion       3 escenarios en Power Automate · 0 diferencias
 [ OK ] envios-demo        Excel real: meter una columna no rompe nada · 0 errores en 11 hojas
@@ -97,7 +97,7 @@ Looking for a **remote or hybrid (Bogotá)** role in data analysis, process auto
 | **Colombia's foreign trade** | DANE export microdata (3.7 million records) in SQL and Power BI. All 13 bulletin figures reconcile; found errors the bulletin doesn't show. Two n8n flows with a local AI summary I approve. 101 tests. | [Code](https://github.com/Dsergio909/comercio-exterior-colombia) |
 | **Olist logistics** | 99,441 orders from a Brazilian online store: where deliveries get delayed and how much the review score drops when they arrive late. SQL, Power BI, 60 tests. | [Code](https://github.com/Dsergio909/olist-logistica-sql) |
 | **Flights in Colombia** | Routes, seasons and airlines with Aerocivil data. After Viva and Ultra left, Avianca and LATAM rose to 77.9% of domestic passengers. SQL, Power BI, 46 tests. | [Code](https://github.com/Dsergio909/vuelos-colombia) |
-| **GA4 revenue in BigQuery** | Why an online store's two revenue figures don't match: 55 dollars across 5,692 purchases, and 15.92% of purchases come without an ID. Google's public GA4 sample, SQL in BigQuery and a Data Studio dashboard. 150 tests. | [Code](https://github.com/Dsergio909/ga4-cuadre-embudo-bigquery) |
+| **GA4 revenue in BigQuery** | Why an online store's two revenue figures don't match: 55 dollars across 5,692 purchases, and 15.92% of purchases come without an ID. Google's public GA4 sample, SQL in BigQuery and a Data Studio dashboard. 170 tests. | [Code](https://github.com/Dsergio909/ga4-cuadre-embudo-bigquery) |
 | **Admissions funnel with a CRM** | From the form to the CRM with no manual copying: n8n, HubSpot and Airtable. 60 of 60 test applications ended up where they belong and unclear ones go to a person. Made-up data. 80 tests. | [Code](https://github.com/Dsergio909/embudo-admision-crm) |
 | **Payment reconciliation** | Power Automate for desktop matches statements from three banks with open invoices. It ran in 3 scenarios with 0 differences. Made-up data, official exchange rate. | [Code](https://github.com/Dsergio909/pad-conciliacion-recaudos) |
 | **Shipping requests (sample)** | Independent project for a real user, shown with made-up data: form, Excel with formulas and an Office Script, a bulk upload sheet and 9 indicators for Power BI. It finds each column by its title, so a new form column breaks nothing. | [Code](https://github.com/Dsergio909/solicitudes-envio-demo) |
@@ -114,7 +114,7 @@ Looking for a **remote or hybrid (Bogotá)** role in data analysis, process auto
 [ OK ] foreign-trade      13 of 13 DANE bulletin figures match · 101 tests
 [ OK ] flights-colombia   56 of 56 dashboard figures match the SQL · 46 tests
 [ OK ] olist-logistics    46 figures redone another way, all equal · 60 tests
-[ OK ] ga4-bigquery       3,656 dashboard figures match the SQL · 150 tests
+[ OK ] ga4-bigquery       3,656 dashboard figures match the SQL · 170 tests
 [ OK ] crm-funnel         60 of 60 test applications where they belong · 80 tests
 [ OK ] reconciliation     3 scenarios in Power Automate · 0 differences
 [ OK ] shipping-demo      real Excel: inserting a column breaks nothing · 0 errors in 11 sheets
