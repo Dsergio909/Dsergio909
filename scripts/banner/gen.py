@@ -292,7 +292,7 @@ CARDS = [
     ('embudo-admision-crm', 'Embudo con CRM', True, 'público',
      ['Del formulario al CRM sin copiar a mano.', '60 de 60 solicitudes de prueba donde', 'debían. Lo dudoso lo revisa una persona.'],
      'n8n · hubspot · airtable · 80 pruebas', 'ver código →'),
-    ('pad-conciliacion-recaudos', 'Conciliación bancaria', True, 'público',
+    ('pad-conciliacion-recaudos', 'Conciliación de recaudos', True, 'público',
      ['Power Automate cruza los extractos de 3', 'bancos con las facturas pendientes: 3', 'escenarios, 0 diferencias. Datos inventados.'],
      'power-automate · sql · excel · 94 pruebas', 'ver código →'),
 ]
