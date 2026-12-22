@@ -286,6 +286,15 @@ CARDS = [
     ('crunch-heist', 'Crunch Heist', False, 'en pruebas',
      ['Juego de Roblox con universo propio:', 'robos entre bases, tycoon y colección,', 'sin pay-to-win. Hecho con Claude Code.'],
      'roblox · luau · claude-code', ''),
+    ('ga4-cuadre-embudo-bigquery', 'GA4 en BigQuery', True, 'público',
+     ['Dos ingresos que no cuadran en una tienda', 'en línea: 55 dólares entre 5.692 compras.', 'El 15,92 % de las compras no trae id.'],
+     'sql · bigquery · data-studio · 150 pruebas', 'ver código →'),
+    ('embudo-admision-crm', 'Embudo con CRM', True, 'público',
+     ['Del formulario al CRM sin copiar a mano.', '60 de 60 solicitudes de prueba donde', 'debían. Lo dudoso lo revisa una persona.'],
+     'n8n · hubspot · airtable · 80 pruebas', 'ver código →'),
+    ('pad-conciliacion-recaudos', 'Conciliación bancaria', True, 'público',
+     ['Power Automate cruza los extractos de 3', 'bancos con las facturas pendientes: 3', 'escenarios, 0 diferencias. Datos inventados.'],
+     'power-automate · sql · excel · 94 pruebas', 'ver código →'),
 ]
 
 
