@@ -13,7 +13,7 @@
 <text x="22" y="128" font-size="15.5" fill="#a7f3c0">Cuánto cuesta de verdad cada pieza y a</text>
 <text x="22" y="152" font-size="15.5" fill="#a7f3c0">qué precio venderla. Cotiza en n8n y yo</text>
 <text x="22" y="176" font-size="15.5" fill="#a7f3c0">apruebo. Datos inventados, método real.</text>
-<text x="22" y="226" font-size="13.5" fill="#138a3b">$ stack: <tspan fill="#25c45c">sql · power-bi · n8n · 71 pruebas</tspan></text>
+<text x="22" y="226" font-size="13.5" fill="#138a3b">$ stack: <tspan fill="#25c45c">sql · power-bi · n8n · 73 pruebas</tspan></text>
 <text x="578" y="226" text-anchor="end" font-size="15" font-weight="700" fill="#ffffff">ver código →</text>
 </g>
 <rect x=".5" y=".5" width="599" height="259" rx="14" fill="none" stroke="#25c45c" stroke-opacity=".45"/></g></svg>

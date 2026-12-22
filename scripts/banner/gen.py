@@ -267,7 +267,7 @@ CARDS = [
      'sql · duckdb · power-bi · 46 pruebas', 'ver código →'),
     ('taller3d-costos', 'Taller 3D: costos', True, 'público',
      ['Cuánto cuesta de verdad cada pieza y a', 'qué precio venderla. Cotiza en n8n y yo', 'apruebo. Datos inventados, método real.'],
-     'sql · power-bi · n8n · 71 pruebas', 'ver código →'),
+     'sql · power-bi · n8n · 73 pruebas', 'ver código →'),
     ('supplier-radar', 'Supplier Radar', True, 'en línea',
      ['Mi sistema de proveedores y contratos,', 'rehecho: lee hasta fotos del celular y', 'revisa que cada documento esté vigente.'],
      'apps-script · ocr · gmail · $0 licencias', 'ver demo →'),
@@ -294,7 +294,7 @@ CARDS = [
      'n8n · hubspot · airtable · 80 pruebas', 'ver código →'),
     ('pad-conciliacion-recaudos', 'Conciliación de recaudos', True, 'público',
      ['Power Automate cruza los extractos de 3', 'bancos con las facturas pendientes: 3', 'escenarios, 0 diferencias. Datos inventados.'],
-     'power-automate · sql · excel · 94 pruebas', 'ver código →'),
+     'power-automate · sql · excel · 104 pruebas', 'ver código →'),
 ]
 
 
