@@ -13,7 +13,7 @@
 <text x="22" y="128" font-size="15.5" fill="#a7f3c0">3,7 millones de registros del DANE en</text>
 <text x="22" y="152" font-size="15.5" fill="#a7f3c0">SQL y Power BI: cuadra 13 de 13 con el</text>
 <text x="22" y="176" font-size="15.5" fill="#a7f3c0">boletín. n8n con IA local que yo apruebo.</text>
-<text x="22" y="226" font-size="13.5" fill="#138a3b">$ stack: <tspan fill="#25c45c">sql · duckdb · power-bi · n8n · 100 pruebas</tspan></text>
+<text x="22" y="226" font-size="13.5" fill="#138a3b">$ stack: <tspan fill="#25c45c">sql · duckdb · power-bi · n8n · 101 pruebas</tspan></text>
 <text x="578" y="226" text-anchor="end" font-size="15" font-weight="700" fill="#ffffff">ver código →</text>
 </g>
 <rect x=".5" y=".5" width="599" height="259" rx="14" fill="none" stroke="#25c45c" stroke-opacity=".45"/></g></svg>

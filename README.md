@@ -47,7 +47,7 @@ Busco un rol **remoto o híbrido (Bogotá)** en análisis de datos, automatizaci
 Cifras reales de mi registro de trabajo. Cada entrega lleva su verificación.
 
 ```text
-[ OK ] comercio-exterior  13 de 13 cifras del boletín del DANE · 100 pruebas
+[ OK ] comercio-exterior  13 de 13 cifras del boletín del DANE · 101 pruebas
 [ OK ] vuelos-colombia    56 de 56 cifras del tablero iguales al SQL · 46 pruebas
 [ OK ] olist-logistica    35 cifras rehechas por otro camino, todas iguales · 60 pruebas
 [ OK ] ga4-bigquery       3.656 cifras del tablero iguales al SQL · 150 pruebas
@@ -55,7 +55,7 @@ Cifras reales de mi registro de trabajo. Cada entrega lleva su verificación.
 [ OK ] conciliacion       3 escenarios en Power Automate · 0 diferencias
 [ OK ] envios-demo        Excel real: meter una columna no rompe nada · 0 errores en 11 hojas
 [ OK ] taller3d-costos    la misma fórmula en Python, SQL, Power BI y n8n · 71 pruebas
-[ OK ] supplier-scout     58 de 58 proveedores comprobados por NIT · 204 pruebas
+[ OK ] supplier-scout     58 de 58 proveedores comprobados por NIT · 205 pruebas
 [ OK ] supplier-radar     159/201 fotos difíciles bien leídas · 0 aplicadas mal
 [ OK ] mesa-de-cotejo     113 pruebas · 24 de 24 fallas de auditoría corregidas
 [ OK ] ojo-del-mundo      14 herramientas MCP · pruebas en Windows, macOS y Linux
@@ -94,7 +94,7 @@ Looking for a **remote or hybrid (Bogotá)** role in data analysis, process auto
 
 | Project | What it is | Links |
 |---|---|---|
-| **Colombia's foreign trade** | DANE export microdata (3.7 million records) in SQL and Power BI. All 13 bulletin figures reconcile; found errors the bulletin doesn't show. Two n8n flows with a local AI summary I approve. 100 tests. | [Code](https://github.com/Dsergio909/comercio-exterior-colombia) |
+| **Colombia's foreign trade** | DANE export microdata (3.7 million records) in SQL and Power BI. All 13 bulletin figures reconcile; found errors the bulletin doesn't show. Two n8n flows with a local AI summary I approve. 101 tests. | [Code](https://github.com/Dsergio909/comercio-exterior-colombia) |
 | **Olist logistics** | 99,441 orders from a Brazilian online store: where deliveries get delayed and how much the review score drops when they arrive late. SQL, Power BI, 60 tests. | [Code](https://github.com/Dsergio909/olist-logistica-sql) |
 | **Flights in Colombia** | Routes, seasons and airlines with Aerocivil data. After Viva and Ultra left, Avianca and LATAM rose to 77.9% of domestic passengers. SQL, Power BI, 46 tests. | [Code](https://github.com/Dsergio909/vuelos-colombia) |
 | **GA4 revenue in BigQuery** | Why an online store's two revenue figures don't match: 55 dollars across 5,692 purchases, and 15.92% of purchases come without an ID. Google's public GA4 sample, SQL in BigQuery and a Data Studio dashboard. 150 tests. | [Code](https://github.com/Dsergio909/ga4-cuadre-embudo-bigquery) |
@@ -111,7 +111,7 @@ Looking for a **remote or hybrid (Bogotá)** role in data analysis, process auto
 
 ### `> tail achievements.log`
 ```text
-[ OK ] foreign-trade      13 of 13 DANE bulletin figures match · 100 tests
+[ OK ] foreign-trade      13 of 13 DANE bulletin figures match · 101 tests
 [ OK ] flights-colombia   56 of 56 dashboard figures match the SQL · 46 tests
 [ OK ] olist-logistics    35 figures redone another way, all equal · 60 tests
 [ OK ] ga4-bigquery       3,656 dashboard figures match the SQL · 150 tests
@@ -119,7 +119,7 @@ Looking for a **remote or hybrid (Bogotá)** role in data analysis, process auto
 [ OK ] reconciliation     3 scenarios in Power Automate · 0 differences
 [ OK ] shipping-demo      real Excel: inserting a column breaks nothing · 0 errors in 11 sheets
 [ OK ] 3d-workshop-costs  same formula in Python, SQL, Power BI and n8n · 71 tests
-[ OK ] supplier-scout     58 of 58 suppliers verified by tax ID · 204 tests
+[ OK ] supplier-scout     58 of 58 suppliers verified by tax ID · 205 tests
 [ OK ] supplier-radar     159/201 hard photos read right · 0 wrongly applied
 [ OK ] mesa-de-cotejo     113 tests · 24 of 24 audit findings fixed
 [ OK ] ojo-del-mundo      14 MCP tools · tests on Windows, macOS and Linux

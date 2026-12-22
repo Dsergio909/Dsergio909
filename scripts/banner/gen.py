@@ -258,7 +258,7 @@ def banner():
 CARDS = [
     ('comercio-exterior-colombia', 'Comercio exterior', True, 'público',
      ['3,7 millones de registros del DANE en', 'SQL y Power BI: cuadra 13 de 13 con el', 'boletín. n8n con IA local que yo apruebo.'],
-     'sql · duckdb · power-bi · n8n · 100 pruebas', 'ver código →'),
+     'sql · duckdb · power-bi · n8n · 101 pruebas', 'ver código →'),
     ('olist-logistica-sql', 'Olist logística', True, 'público',
      ['99.441 pedidos de una tienda de Brasil:', 'dónde se demoran las entregas y cuánto', 'cae la nota cuando llegan tarde.'],
      'sql · duckdb · power-bi · 60 pruebas', 'ver código →'),
@@ -273,7 +273,7 @@ CARDS = [
      'apps-script · ocr · gmail · $0 licencias', 'ver demo →'),
     ('supplier-scout', 'Supplier Scout', True, 'en línea',
      ['Busca proveedores como lo hace compras:', 'nacionales (SECOP II), los tuyos y los', 'cercanos. 58 de 58 comprobados por NIT.'],
-     'secop-ii · openstreetmap · 204 pruebas', 'ver demo →'),
+     'secop-ii · openstreetmap · 205 pruebas', 'ver demo →'),
     ('mesa-de-cotejo', 'Mesa de Cotejo', True, 'en línea',
      ['Reclamos por suplantación sin que se', 'venza ningún plazo de la Ley 2573.', '113 pruebas; las fechas, nunca con IA.'],
      'javascript · días hábiles · 3 idiomas', 'ver demo →'),
