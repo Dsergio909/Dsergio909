@@ -55,7 +55,7 @@ Cifras reales de mi registro de trabajo. Cada entrega lleva su verificación.
 [ OK ] conciliacion       3 escenarios en Power Automate · 0 diferencias
 [ OK ] envios-demo        Excel real: meter una columna no rompe nada · 0 errores en 11 hojas
 [ OK ] taller3d-costos    la misma fórmula en Python, SQL, Power BI y n8n · 73 pruebas
-[ OK ] supplier-scout     58 de 58 proveedores comprobados por NIT · 205 pruebas
+[ OK ] supplier-scout     58 de 58 proveedores comprobados por NIT · 209 pruebas
 [ OK ] supplier-radar     159/201 fotos difíciles bien leídas · 0 aplicadas mal
 [ OK ] mesa-de-cotejo     113 pruebas · 24 de 24 fallas de auditoría corregidas
 [ OK ] ojo-del-mundo      14 herramientas MCP · pruebas en Windows, macOS y Linux
@@ -119,7 +119,7 @@ Looking for a **remote or hybrid (Bogotá)** role in data analysis, process auto
 [ OK ] reconciliation     3 scenarios in Power Automate · 0 differences
 [ OK ] shipping-demo      real Excel: inserting a column breaks nothing · 0 errors in 11 sheets
 [ OK ] 3d-workshop-costs  same formula in Python, SQL, Power BI and n8n · 73 tests
-[ OK ] supplier-scout     58 of 58 suppliers verified by tax ID · 205 tests
+[ OK ] supplier-scout     58 of 58 suppliers verified by tax ID · 209 tests
 [ OK ] supplier-radar     159/201 hard photos read right · 0 wrongly applied
 [ OK ] mesa-de-cotejo     113 tests · 24 of 24 audit findings fixed
 [ OK ] ojo-del-mundo      14 MCP tools · tests on Windows, macOS and Linux

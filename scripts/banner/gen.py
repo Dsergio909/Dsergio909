@@ -273,7 +273,7 @@ CARDS = [
      'apps-script · ocr · gmail · $0 licencias', 'ver demo →'),
     ('supplier-scout', 'Supplier Scout', True, 'en línea',
      ['Busca proveedores como lo hace compras:', 'nacionales (SECOP II), los tuyos y los', 'cercanos. 58 de 58 comprobados por NIT.'],
-     'secop-ii · openstreetmap · 205 pruebas', 'ver demo →'),
+     'secop-ii · openstreetmap · 209 pruebas', 'ver demo →'),
     ('mesa-de-cotejo', 'Mesa de Cotejo', True, 'en línea',
      ['Reclamos por suplantación sin que se', 'venza ningún plazo de la Ley 2573.', '113 pruebas; las fechas, nunca con IA.'],
      'javascript · días hábiles · 3 idiomas', 'ver demo →'),
