@@ -68,14 +68,22 @@ Cifras reales de mi registro de trabajo. Cada entrega lleva su verificación.
 ## `> cat stack.txt`
 
 ```text
-ia_y_agentes     Claude Code · MCP · Gemini · IA local (Ollama)
-automatizacion   n8n · Power Automate (RPA) · Apps Script · AppSheet · Office Scripts
-crm_y_tablas     HubSpot · Airtable
-3d_y_video       Blender · DaVinci Resolve · Bambu Studio · Inkscape
-datos            SQL · DuckDB · BigQuery (datos de GA4) · Python
-tableros         Power BI · DAX · Power Query · Excel
-negocios         Bloomberg Market Concepts
-explorando       Antigravity · Google Flow · Higgsfield · Adobe
+ia_y_agentes    Claude Code · Gemini
+                MCP · Ollama (local)
+automatizacion  n8n · Power Automate (RPA)
+                Apps Script · AppSheet
+                Office Scripts · BPMN
+crm_y_tablas    HubSpot · Airtable
+3d_y_video      Blender · DaVinci Resolve
+                Bambu Studio · Inkscape
+datos           SQL · DuckDB
+                BigQuery (datos de GA4)
+                Python (básico)
+tableros        Power BI · Data Studio
+                DAX · Power Query · Excel
+negocios        Bloomberg Market Concepts
+explorando      Antigravity · Google Flow
+                Higgsfield · Adobe
 ```
 
 <img src="assets/matrix-divider.svg" width="100%" alt=""/>
@@ -130,7 +138,7 @@ Looking for a **remote or hybrid (Bogotá)** role in data analysis, process auto
 ```
 
 ### `> cat stack.txt`
-Claude Code · MCP · Gemini · Local LLMs (Ollama) · n8n · Power Automate (RPA) · Apps Script · AppSheet · Office Scripts · HubSpot · Airtable · SQL · DuckDB · BigQuery (GA4 data) · Power BI · DAX · Power Query · Excel · Python · Blender · DaVinci Resolve · Bambu Studio · Inkscape · Bloomberg Market Concepts.
+Claude Code · MCP · Gemini · Local LLMs (Ollama) · n8n · Power Automate (RPA) · Apps Script · AppSheet · Office Scripts · BPMN · HubSpot · Airtable · SQL · DuckDB · BigQuery (GA4 data) · Power BI · Data Studio · DAX · Power Query · Excel · Python (basic) · Blender · DaVinci Resolve · Bambu Studio · Inkscape · Bloomberg Market Concepts.
 
 ### `> contact`
 [Portfolio](https://dsergio909.github.io/) · [LinkedIn](https://linkedin.com/in/sergio-david-garcia-celis-836b8a250) · [dsergio909@gmail.com](mailto:dsergio909@gmail.com)
