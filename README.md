@@ -69,9 +69,10 @@ Cifras reales de mi registro de trabajo. Cada entrega lleva su verificación.
 
 ```text
 ia_y_agentes     Claude Code · MCP · Gemini · IA local (Ollama)
-automatizacion   Apps Script · AppSheet · n8n · Make
-3d_y_video       Blender · DaVinci Resolve · Bambu Studio · Inkscape · Canva
-datos            SQL · DuckDB · Power BI · DAX · Power Query · Excel
+automatizacion   n8n · Power Automate (RPA) · Apps Script · AppSheet · Office Scripts
+crm_y_tablas     HubSpot · Airtable
+3d_y_video       Blender · DaVinci Resolve · Bambu Studio · Inkscape
+datos            SQL · DuckDB · BigQuery (datos de GA4) · Power BI · DAX · Power Query · Excel · Python
 negocios         Bloomberg Market Concepts
 explorando       Antigravity · Google Flow · Higgsfield · Adobe
 ```
@@ -128,7 +129,7 @@ Looking for a **remote or hybrid (Bogotá)** role in data analysis, process auto
 ```
 
 ### `> cat stack.txt`
-Claude Code · MCP · Gemini · Local LLMs (Ollama) · Apps Script · AppSheet · n8n · Make · SQL · DuckDB · Power BI · DAX · Power Query · Excel · Blender · DaVinci Resolve · Bambu Studio · Inkscape · Canva · Bloomberg Market Concepts.
+Claude Code · MCP · Gemini · Local LLMs (Ollama) · n8n · Power Automate (RPA) · Apps Script · AppSheet · Office Scripts · HubSpot · Airtable · SQL · DuckDB · BigQuery (GA4 data) · Power BI · DAX · Power Query · Excel · Python · Blender · DaVinci Resolve · Bambu Studio · Inkscape · Bloomberg Market Concepts.
 
 ### `> contact`
 [Portfolio](https://dsergio909.github.io/) · [LinkedIn](https://linkedin.com/in/sergio-david-garcia-celis-836b8a250) · [dsergio909@gmail.com](mailto:dsergio909@gmail.com)
