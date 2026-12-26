@@ -72,7 +72,8 @@ ia_y_agentes     Claude Code · MCP · Gemini · IA local (Ollama)
 automatizacion   n8n · Power Automate (RPA) · Apps Script · AppSheet · Office Scripts
 crm_y_tablas     HubSpot · Airtable
 3d_y_video       Blender · DaVinci Resolve · Bambu Studio · Inkscape
-datos            SQL · DuckDB · BigQuery (datos de GA4) · Power BI · DAX · Power Query · Excel · Python
+datos            SQL · DuckDB · BigQuery (datos de GA4) · Python
+tableros         Power BI · DAX · Power Query · Excel
 negocios         Bloomberg Market Concepts
 explorando       Antigravity · Google Flow · Higgsfield · Adobe
 ```
