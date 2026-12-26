@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-README del perfil de GitHub de Sergio García, en español e inglés, con banner y tarjetas SVG de estilo Matrix.
+README del perfil de GitHub de Sergio Garcia, en español e inglés, con banner y tarjetas SVG de estilo Matrix.
 
 ## Cómo está hecho
 - `README.md`: el texto. Va dos veces, primero en español y abajo en inglés.

@@ -142,7 +142,7 @@ def banner():
     FX, FY = 772, 20
     A = []
     A.append(f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">')
-    A.append('<title>Sergio García en estilo Matrix: su cara formada por caracteres verdes, dos gatos de código y un registro de lo que hace que se va actualizando</title>')
+    A.append('<title>Sergio Garcia en estilo Matrix: su cara formada por caracteres verdes, dos gatos de código y un registro de lo que hace que se va actualizando</title>')
     A.append('<style>' + font_css((400, 700)) + '</style>')
 
     # cara a partir del avatar: brillo → carácter más denso y verde más claro
@@ -218,7 +218,7 @@ def banner():
     A.append(f'<text x="56" y="70" font-size="15" fill="{G2}">sergio@bogota<tspan fill="{G3}">:~$</tspan> ./actualizar_perfil.sh</text>')
     A.append(f'<text x="742" y="70" text-anchor="end" font-size="13" fill="#ffffff">[ sigue al conejo blanco ]'
              '<animate attributeName="opacity" values="1;.25;1" dur="2.2s" repeatCount="indefinite"/></text>')
-    A.append(f'<g filter="url(#glow2)"><text x="52" y="136" font-size="60" font-weight="700" fill="{G4}" letter-spacing="1">SERGIO GARCÍA'
+    A.append(f'<g filter="url(#glow2)"><text x="52" y="136" font-size="60" font-weight="700" fill="{G4}" letter-spacing="1">SERGIO GARCIA'
              '<animate attributeName="opacity" values="1;1;.4;1;.75;1;1" keyTimes="0;.6;.61;.62;.63;.64;1" dur="5s" repeatCount="indefinite"/></text></g>')
     A.append(f'<text x="56" y="170" font-size="17" fill="{G3}">Negocios Internacionales · IA · Automatización</text>')
     A.append(f'<text x="56" y="214" font-size="14" fill="{G1}">// <!--live-->{esc(LIVE_DEFAULT)}<!--/live--></text>')
