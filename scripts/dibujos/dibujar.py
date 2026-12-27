@@ -39,8 +39,8 @@ TEXTOS = {
     '-en': dict(
         coma=False, a_tiempo='Arrived on time', tarde='Arrived late', promedio='{} days on average',
         despacho='handling', transporte='carrier', dia='day {:.0f}: the on-time order has arrived',
-        fuera=['copy the data to Excel', 'check for duplicates', 'update the row', 'ask for what is missing', 'complete the row', 'check for open spots', 'tell them it is full', 'record the result'],
-        sigue=['write to set a time', 'book the interview', 'hold the interview', 'decide on admission', 'share the decision'],
+        fuera=['copy the data to Excel', 'check for duplicates', 'update the row', 'ask for missing info', 'complete the row', 'check for open spots', 'say there are no spots', 'record the result'],
+        sigue=['email to set a time', 'book the interview', 'hold the interview', 'decide on admission', 'share the decision'],
         nueva=['review unclear cases'], nueva_en_dos=['review', 'unclear cases'],
         grupos=('No longer done by hand', 'Still done by hand', 'New'), a_mano='{}: {} by hand', antes='Before', ahora='Now'),
 }
@@ -51,14 +51,14 @@ _medidas = {}
 def ancho(texto, tam, peso=400):
     """Ancho real del texto en px, medido con la letra."""
     if peso not in _medidas:
-        f = instancer.instantiateVariableFont(TTFont(LETRA), {'wght': peso, 'wdth': 100})
+        f = instancer.instantiateVariableFont(TTFont(LETRA, recalcTimestamp=False), {'wght': peso, 'wdth': 100})
         _medidas[peso] = (f.getBestCmap(), f['hmtx'], f['head'].unitsPerEm)
     mapa, avances, unidad = _medidas[peso]
     return sum(avances[mapa[ord(x)]][0] for x in texto) / unidad * tam
 
 
 def letra_incrustada(peso, letras):
-    f = instancer.instantiateVariableFont(TTFont(LETRA), {'wght': float(peso), 'wdth': 100})
+    f = instancer.instantiateVariableFont(TTFont(LETRA, recalcTimestamp=False), {'wght': float(peso), 'wdth': 100})
     o = subset.Options()
     o.flavor, o.layout_features, o.hinting, o.name_IDs, o.notdef_outline = 'woff', ['kern', 'liga', 'tnum'], False, [], False
     s = subset.Subsetter(o)
