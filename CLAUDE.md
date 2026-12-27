@@ -1,19 +1,32 @@
 # CLAUDE.md
 
-README del perfil de GitHub de Sergio Garcia, en español e inglés, con banner y tarjetas SVG de estilo Matrix.
+README del perfil de GitHub de Sergio Garcia. Cuatro casos, cada uno con su prueba a la vista, y una lista corta de otros trabajos.
 
 ## Cómo está hecho
-- `README.md`: el texto. Va dos veces, primero en español y abajo en inglés.
-- `assets/`: el banner, las tarjetas, las píldoras y el divisor.
-- `scripts/banner/gen.py`: genera los SVG (necesita Pillow, fonttools y brotli).
-- `scripts/update_live.py`: actualiza la línea «último push» del banner. Lo corre GitHub Actions una vez al día.
+- `README.md`: español. Es lo que se ve en el perfil.
+- `README.en.md`: inglés. Se abre desde el enlace «English», en la vista de archivo de GitHub.
+- `assets/`: las imágenes. Las que llevan `-en` son del inglés.
+- `scripts/dibujos/dibujar.py`: hace `pedido*.svg` y `tareas*.svg` en los dos idiomas (necesita `fonttools`). Los textos y los datos están al comienzo del archivo.
+- `radar*`: recortes de la pantalla real de la demo de Supplier Radar. No se les cambia ninguna palabra: si la demo cambia, se toman otra vez.
+- `gata-y-arete.webp`: dos cuadros de un reel. La gata es de IA; el arete, un render de Blender.
+
+Cada figura tiene cuatro versiones: clara, `-osc` (tema oscuro), `-med` (tableta o media pantalla) y `-cel` (teléfono). `-med` y `-cel` llevan los dos temas adentro.
+
+## Cortes de ancho
+Los dos README usan cortes distintos porque GitHub les da columnas distintas (medido el 27 de diciembre de 2026).
+- Perfil: `-cel` hasta 590 px y de 768 a 890; `-med` hasta 1255.
+- Vista de archivo, en inglés: `-cel` hasta 590; `-med` hasta 944 y de 1012 a 1200.
+- Una `source` nunca mezcla ancho y color: si alguien fija GitHub en oscuro, GitHub la enciende sin mirar el ancho.
 
 ## Cómo se prueba
-- `python scripts/update_live.py` debe terminar sin error. Si la API no responde, deja el banner igual.
-- Cada tarjeta nueva se abre en el navegador y se revisa que el texto no se salga.
-- Cada cifra sale del repositorio del proyecto y debe ser la misma en español y en inglés.
+- `python scripts/dibujos/dibujar.py` termina sin error. Se detiene si un texto se sale o se encima.
+- Se miran los dos README en claro y en oscuro, en computador, a media pantalla y en teléfono.
+- Cada cifra sale del repositorio de su proyecto y es la misma en español y en inglés.
+- Ninguna imagen de `assets/` queda sin usar.
 
 ## Qué no tocar
-- El estilo Matrix.
-- La línea entre `<!--live-->` y `<!--/live-->` de `assets/matrix.svg`: la escribe el script.
+- El rojo: solo marca lo que salió mal o se frenó.
+- Nada de fondos oscuros con neón, consola, insignias ni tarjetas repetidas. El estilo anterior se retiró a pedido de Sergio.
+- Su apellido va sin tilde: «Garcia».
 - Nunca van teléfonos, claves ni direcciones.
+- Sergio colabora con FoxyMaker3D; no es el dueño.
