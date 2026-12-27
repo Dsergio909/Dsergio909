@@ -45,20 +45,29 @@ TEXTOS = {
         grupos=('No longer done by hand', 'Still done by hand', 'New'), a_mano='{}: {} by hand', antes='Before', ahora='Now'),
 }
 
-_medidas = {}
+_pesos, _medidas = {}, {}
+
+
+def con_peso(peso):
+    """La letra fijada en ese peso. Se prepara una sola vez: es lo que más demora."""
+    if peso not in _pesos:
+        b = io.BytesIO()
+        instancer.instantiateVariableFont(TTFont(LETRA, recalcTimestamp=False), {'wght': peso, 'wdth': 100}).save(b)
+        _pesos[peso] = b.getvalue()
+    return TTFont(io.BytesIO(_pesos[peso]), recalcTimestamp=False)
 
 
 def ancho(texto, tam, peso=400):
     """Ancho real del texto en px, medido con la letra."""
     if peso not in _medidas:
-        f = instancer.instantiateVariableFont(TTFont(LETRA, recalcTimestamp=False), {'wght': peso, 'wdth': 100})
+        f = con_peso(peso)
         _medidas[peso] = (f.getBestCmap(), f['hmtx'], f['head'].unitsPerEm)
     mapa, avances, unidad = _medidas[peso]
     return sum(avances[mapa[ord(x)]][0] for x in texto) / unidad * tam
 
 
 def letra_incrustada(peso, letras):
-    f = instancer.instantiateVariableFont(TTFont(LETRA, recalcTimestamp=False), {'wght': float(peso), 'wdth': 100})
+    f = con_peso(peso)
     o = subset.Options()
     o.flavor, o.layout_features, o.hinting, o.name_IDs, o.notdef_outline = 'woff', ['kern', 'liga', 'tnum'], False, [], False
     s = subset.Subsetter(o)
