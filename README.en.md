@@ -16,11 +16,11 @@ The code in my projects is written by AI, mostly Claude. I define the problem, s
   <img src="assets/pedido-en.svg" width="100%" alt="Average days per order, on the same scale. Arrived on time: 3.0 days of handling and 8.0 with the carrier, 11.0 in total. Arrived late: 6.0 days of handling and 27.9 with the carrier, 33.9 in total.">
 </picture></p>
 
-I went through 99,441 orders from Olist, an online marketplace in Brazil, with SQL and Power BI. Handling means approving the payment and getting the order ready. 6.8% of deliveries arrived late, and in 77.6% of those the seller had shipped on time. When an order is a week or more late, the average review score drops from 4.29 to 1.73 out of 5.
+I went through 99,441 orders from Olist, an online marketplace in Brazil, with SQL and Power BI. Handling means approving the payment and getting the order ready. 6.8% of deliveries arrived late, and in 77.6% of those the seller had shipped on time. When an order is a week or more late, the average review score drops from 4.29 to 1.73 out of&nbsp;5.
 
 [Code and results](https://github.com/Dsergio909/olist-logistica-sql/blob/main/README.en.md)&emsp;[Dashboard&nbsp;PDF&nbsp;(in&nbsp;Spanish)](https://github.com/Dsergio909/olist-logistica-sql/blob/main/tablero.pdf)
 
-## From 13 manual tasks to 6, in a sample admissions process
+## From 13 manual tasks to 6, in a sample admissions&nbsp;process
 
 <p><picture>
   <source media="(max-width: 590px)" srcset="assets/tareas-en-cel.svg">
@@ -52,7 +52,7 @@ Supplier Radar reads emails and documents from suppliers. This email, in Spanish
 
 I collaborate with FoxyMaker3D. I use AI agents for design and marketing, connected to Blender and DaVinci Resolve (through MCP) and to Bambu Studio. I learned to define the task clearly before launching more agents: with 9 well-scoped agents, all 9 finished; out of 189 launched at once, 165&nbsp;did&nbsp;not.
 
-In the reels the product comes from Blender, because AI distorts it. Here the cat is AI and the earring is a render of the actual 3D model.
+In the reels the product comes from Blender, because AI distorts it. Here the cat is AI and the earring is a render of the actual 3D&nbsp;model.
 
 [Agents case study](https://dsergio909.github.io/?lang=en#caso-foxy)&emsp;[The reels](https://dsergio909.github.io/?lang=en#contenido)&emsp;[Costing&nbsp;template](https://github.com/Dsergio909/taller3d-costos#english), made-up&nbsp;data<br clear="all">
 

@@ -7,7 +7,7 @@ El código de mis proyectos lo escribe la IA, casi siempre Claude. Yo defino el 
 
 [Hoja&nbsp;de&nbsp;vida](https://dsergio909.github.io/cv/Sergio_Garcia_Celis_Hoja_de_vida.pdf)&emsp;[Portafolio](https://dsergio909.github.io/)&emsp;[LinkedIn](https://linkedin.com/in/sergio-david-garcia-celis-836b8a250)&emsp;[dsergio909@gmail.com](mailto:dsergio909@gmail.com)&emsp;[English](README.en.md)
 
-## Los pedidos que llegan tarde se atascan en la transportadora
+## Los pedidos que llegan tarde se atascan en&nbsp;la&nbsp;transportadora
 
 <p><picture>
   <source media="(max-width: 590px), (min-width: 768px) and (max-width: 890px)" srcset="assets/pedido-cel.svg">
