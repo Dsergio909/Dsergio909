@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-README del perfil de GitHub de Sergio Garcia. Cuatro casos, cada uno con su prueba a la vista, y una lista corta de otros trabajos.
+README del perfil de GitHub de Sergio Garcia. Cinco casos, cada uno con su prueba a la vista, y una lista corta de otros trabajos.
 
 ## Cómo está hecho
 - `README.md`: español. Es lo que se ve en el perfil.
@@ -8,6 +8,7 @@ README del perfil de GitHub de Sergio Garcia. Cuatro casos, cada uno con su prue
 - `assets/`: las imágenes. Las que llevan `-en` son del inglés.
 - `scripts/dibujos/dibujar.py`: hace `pedido*.svg` y `tareas*.svg` en los dos idiomas (necesita `fonttools`). Los textos y los datos están al comienzo del archivo.
 - `radar*`: recortes de la pantalla real de la demo de Supplier Radar. No se les cambia ninguna palabra: si la demo cambia, se toman otra vez.
+- La tabla de Solicitudes de envío sale de la copia pública de ese repositorio (hoja `Gestion Masiva`, filas 55, 58 y 59).
 - `gata-y-arete.webp`: dos cuadros de un reel. La gata es de IA; el arete, un render de Blender.
 
 Cada figura tiene cuatro versiones: clara, `-osc` (tema oscuro), `-med` (tableta o media pantalla) y `-cel` (teléfono). `-med` y `-cel` llevan los dos temas adentro.

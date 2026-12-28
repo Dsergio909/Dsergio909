@@ -38,11 +38,11 @@ TEXTOS = {
         grupos=('Ya no se hacen a mano', 'Siguen a mano', 'Nueva'), a_mano='{}: {} a mano', antes='Antes', ahora='Ahora'),
     '-en': dict(
         coma=False, a_tiempo='Arrived on time', tarde='Arrived late', promedio='{} days on average',
-        despacho='handling', transporte='carrier', dia='day {:.0f}: the on-time order has arrived',
-        fuera=['copy the data to Excel', 'check for duplicates', 'update the row', 'ask for missing info', 'complete the row', 'check for open spots', 'say there are no spots', 'record the result'],
+        despacho='handling', transporte='carrier', dia='day {:.0f}: average on-time delivery',
+        fuera=['copy the data to Excel', 'check for duplicates', 'update the row', 'ask for missing info', 'complete the row', 'check for open spots', 'notify when full', 'record the result'],
         sigue=['email to set a time', 'book the interview', 'hold the interview', 'decide on admission', 'share the decision'],
         nueva=['review unclear cases'], nueva_en_dos=['review', 'unclear cases'],
-        grupos=('No longer done by hand', 'Still done by hand', 'New'), a_mano='{}: {} by hand', antes='Before', ahora='Now'),
+        grupos=('No longer manual', 'Still manual', 'New'), a_mano='{}: {} manual', antes='Before', ahora='Now'),
 }
 
 _pesos, _medidas = {}, {}
@@ -132,7 +132,7 @@ def pedido(T, k, modo):
             d, tr = dias; b = y + 10
             L.texto(0, y, nombre, 15, peso=600); L.texto(308, y, total(dias), 15, a='end')
             L.barra(0, b, X(d) - 1, h, 'tinta'); L.barra(X(d), b, X(tr), h, 'rojo' if malo else 'gris')
-            L.texto((X(d) - 1) / 2, b + 24.5, num(d), 13, 'sobre', 600, 'middle')
+            L.texto((X(d) - 1) / 2, b + 24.5, num(d), 13 if X(d) > 32 else 12, 'sobre', 600, 'middle')
             L.texto(X(d) + 10, b + 27.5, num(tr), 22, 'sobre' if malo else 'sobregris', 700)
             q = b + h + 9; x2 = 16 + ancho(T['despacho'], 13) + 16
             L.barra(0, q, 11, 11, 'tinta'); L.texto(16, q + 10, T['despacho'], 13, 'suave')
