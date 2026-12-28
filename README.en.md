@@ -26,7 +26,7 @@ I analyzed 99,441 orders from Olist, an online marketplace in Brazil, with SQL a
 | Dec 4, 11:59 | Package | Pending today |
 | Dec 4, 12:00 | Box | Pending, after the cutoff |
 
-This is an independent project for a real user, in use since November 23, 2026. Orders used to arrive in scattered messages, and every waybill was put together by hand. Now they come in through a form, and Excel builds the bulk-upload sheet for the carrier, with city, weight and rate. The cutoff is 12:00, so one minute changes the note. The table comes from the public copy, with fictional data and notes translated from Spanish.
+This is an independent project for a real user, in use since November 23, 2026. Orders used to arrive in scattered messages, and every waybill was put together by hand. Now they come in through a form, and Excel builds the bulk-upload sheet for the carrier, with city, weight and rate. The cutoff is 12:00, so one minute changes the note. The table, translated from Spanish, comes from the public copy: fictional&nbsp;data.
 
 [Code and sample workbook](https://github.com/Dsergio909/solicitudes-envio-demo#english-version)
 
